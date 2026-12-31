@@ -1,6 +1,6 @@
 module golang.org/x/crypto
 
-go 1.17
+go 1.25.0
 
 require (
 	golang.org/x/net v0.0.0-20211112202133-69e39bad7dc2
@@ -8,4 +8,4 @@ require (
 	golang.org/x/term v0.0.0-20201126162022-7de9c90e9dd1
 )
 
-require golang.org/x/text v0.3.6 // indirect
+require golang.org/x/text v0.39.0 // indirect
